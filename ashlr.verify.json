@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "mode": "replace-detected",
+  "commands": [
+    {
+      "id": "aw-help",
+      "kind": "test",
+      "cmd": ["./bin/aw", "help"],
+      "cwd": ".",
+      "timeoutMs": 30000,
+      "required": true,
+      "profiles": ["quick", "merge"]
+    },
+    {
+      "id": "aw-status",
+      "kind": "test",
+      "cmd": ["./bin/aw", "status"],
+      "cwd": ".",
+      "timeoutMs": 60000,
+      "required": true,
+      "profiles": ["quick", "merge"]
+    },
+    {
+      "id": "session-divergence-bats",
+      "kind": "test",
+      "cmd": ["bats", "tests/session-divergence-analyzer.bats"],
+      "cwd": ".",
+      "timeoutMs": 120000,
+      "required": true,
+      "profiles": ["quick", "merge"]
+    }
+  ]
+}
