@@ -1,5 +1,7 @@
 # ashlr-workbench
 
+> **Project direction:** Ashlr's work now continues in [Spool](https://github.com/ashlrai/spool). This repository remains public and usable; the instructions below describe this project.
+
 Your local coding-agent HQ — four agents, one local LLM, ten MCP servers,
 zero cloud dependencies.
 
